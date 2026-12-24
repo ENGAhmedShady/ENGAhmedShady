@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Ahmed Shady — Mechatronics, Robotics, and Automation Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" role="img" aria-label="Ahmed Shady — Mechatronics, Robotics, and Automation Engineer">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0A0F1E"/>
+      <stop offset="0%" stop-color="#070C18"/>
       <stop offset="55%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#13203A"/>
+      <stop offset="100%" stop-color="#13223D"/>
     </linearGradient>
     <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38BDF8"/>
@@ -11,79 +11,155 @@
       <stop offset="100%" stop-color="#F59E0B"/>
     </linearGradient>
     <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.06"/>
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.08"/>
     </linearGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.55"/>
     </pattern>
+    <style>
+      .gear-cw {
+        transform-origin: 0px 0px;
+        animation: spinCW 24s linear infinite;
+      }
+      .ring-ccw {
+        transform-origin: 0px 0px;
+        animation: spinCCW 16s linear infinite;
+      }
+      .outer-dashed {
+        transform-origin: 0px 0px;
+        animation: spinCW 42s linear infinite;
+      }
+      .pulse-led {
+        animation: ledPulse 2.2s ease-in-out infinite;
+      }
+      .radar-wave {
+        transform-origin: 0px 0px;
+        animation: radarExpand 3.4s ease-out infinite;
+      }
+      .trace-flow {
+        stroke-dasharray: 22 140;
+        animation: flowSignal 4.2s linear infinite;
+      }
+      .trace-flow-slow {
+        stroke-dasharray: 18 160;
+        animation: flowSignal 5.6s linear infinite;
+      }
+      @keyframes spinCW {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinCCW {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes ledPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes radarExpand {
+        0% { transform: scale(0.72); opacity: 0.65; }
+        100% { transform: scale(1.22); opacity: 0; }
+      }
+      @keyframes flowSignal {
+        from { stroke-dashoffset: 220; }
+        to { stroke-dashoffset: 0; }
+      }
+    </style>
   </defs>
 
   <!-- Main container -->
-  <rect x="1" y="1" width="1198" height="298" rx="18" fill="url(#bg)" stroke="#1E293B" stroke-width="2"/>
-  <rect x="1" y="1" width="1198" height="298" rx="18" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="308" rx="18" fill="url(#bg)" stroke="#1E293B" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="308" rx="18" fill="url(#grid)"/>
 
-  <!-- Soft ambient glow on right -->
-  <circle cx="995" cy="150" r="175" fill="url(#glow)"/>
+  <!-- Ambient glow -->
+  <circle cx="1000" cy="155" r="185" fill="url(#glow)"/>
 
-  <!-- Circuit trace accents -->
-  <g stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.5" fill="none">
-    <path d="M 0 58 H 90 L 118 86 H 210"/>
-    <circle cx="214" cy="86" r="3.5" fill="#38BDF8" fill-opacity="0.6"/>
-    <path d="M 800 42 H 920 L 950 72 H 1200"/>
-    <circle cx="796" cy="42" r="3.5" fill="#38BDF8" fill-opacity="0.6"/>
-    <path d="M 840 258 H 965 L 995 228 H 1200"/>
-    <circle cx="836" cy="258" r="3.5" fill="#F59E0B" fill-opacity="0.7" stroke="#F59E0B"/>
+  <!-- Base circuit traces -->
+  <g stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.6" fill="none">
+    <path d="M 0 54 H 92 L 122 84 H 245"/>
+    <path d="M 760 40 H 910 L 942 72 H 1200"/>
+    <path d="M 810 268 H 955 L 988 235 H 1200"/>
+    <path d="M 0 266 H 64 L 90 240 H 190"/>
   </g>
 
-  <!-- Stylized Mechatronics Gear & Robotics Emblem (Right Side) -->
-  <g transform="translate(1000, 150)">
-    <!-- Outer dashed technical ring -->
-    <circle cx="0" cy="0" r="96" fill="none" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="8 6"/>
-    <circle cx="0" cy="0" r="74" fill="none" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="2"/>
-    <!-- Gear teeth (8 teeth) -->
-    <g fill="#0EA5E9" fill-opacity="0.22" stroke="#38BDF8" stroke-width="1.8">
-      <rect x="-10" y="-88" width="20" height="16" rx="3"/>
-      <rect x="-10" y="72" width="20" height="16" rx="3"/>
-      <rect x="-88" y="-10" width="16" height="20" rx="3"/>
-      <rect x="72" y="-10" width="16" height="20" rx="3"/>
-      <rect x="-10" y="-88" width="20" height="16" rx="3" transform="rotate(45)"/>
-      <rect x="-10" y="72" width="20" height="16" rx="3" transform="rotate(45)"/>
-      <rect x="-88" y="-10" width="16" height="20" rx="3" transform="rotate(45)"/>
-      <rect x="72" y="-10" width="16" height="20" rx="3" transform="rotate(45)"/>
+  <!-- Animated signal pulses along circuit traces -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 0 54 H 92 L 122 84 H 245" stroke="#38BDF8" stroke-width="2.2" class="trace-flow"/>
+    <path d="M 760 40 H 910 L 942 72 H 1200" stroke="#38BDF8" stroke-width="2.2" class="trace-flow-slow"/>
+    <path d="M 810 268 H 955 L 988 235 H 1200" stroke="#F59E0B" stroke-width="2.2" class="trace-flow"/>
+  </g>
+
+  <!-- Circuit nodes -->
+  <circle cx="248" cy="84" r="3.5" fill="#38BDF8" class="pulse-led"/>
+  <circle cx="756" cy="40" r="3.5" fill="#38BDF8" class="pulse-led"/>
+  <circle cx="806" cy="268" r="3.5" fill="#F59E0B" class="pulse-led"/>
+
+  <!-- Animated Mechatronics Gear & Sensor Assembly (Right Side) -->
+  <g transform="translate(1000, 155)">
+    <!-- Expanding radar pulse -->
+    <circle cx="0" cy="0" r="96" fill="none" stroke="#38BDF8" stroke-width="1.5" class="radar-wave"/>
+
+    <!-- Slowly rotating technical outer ring -->
+    <circle cx="0" cy="0" r="102" fill="none" stroke="#38BDF8" stroke-opacity="0.34" stroke-width="1.5" stroke-dasharray="10 7" class="outer-dashed"/>
+
+    <!-- Rotating 8-tooth precision gear -->
+    <g class="gear-cw">
+      <circle cx="0" cy="0" r="76" fill="none" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="2"/>
+      <g fill="#0EA5E9" fill-opacity="0.22" stroke="#38BDF8" stroke-width="1.8">
+        <rect x="-10" y="-90" width="20" height="16" rx="3"/>
+        <rect x="-10" y="74" width="20" height="16" rx="3"/>
+        <rect x="-90" y="-10" width="16" height="20" rx="3"/>
+        <rect x="74" y="-10" width="16" height="20" rx="3"/>
+        <rect x="-10" y="-90" width="20" height="16" rx="3" transform="rotate(45)"/>
+        <rect x="-10" y="74" width="20" height="16" rx="3" transform="rotate(45)"/>
+        <rect x="-90" y="-10" width="16" height="20" rx="3" transform="rotate(45)"/>
+        <rect x="74" y="-10" width="16" height="20" rx="3" transform="rotate(45)"/>
+      </g>
     </g>
-    <!-- Inner core -->
-    <circle cx="0" cy="0" r="52" fill="#0B1224" stroke="#38BDF8" stroke-width="2"/>
-    <circle cx="0" cy="0" r="32" fill="none" stroke="#F59E0B" stroke-opacity="0.85" stroke-width="2" stroke-dasharray="4 4"/>
-    <!-- Crosshair & microchip node -->
-    <line x1="-22" y1="0" x2="22" y2="0" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.2"/>
-    <line x1="0" y1="-22" x2="0" y2="22" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.2"/>
-    <rect x="-11" y="-11" width="22" height="22" rx="4" fill="#0EA5E9" fill-opacity="0.25" stroke="#38BDF8" stroke-width="1.8"/>
-    <circle cx="0" cy="0" r="4" fill="#F59E0B"/>
+
+    <!-- Inner housing -->
+    <circle cx="0" cy="0" r="54" fill="#0B1224" stroke="#38BDF8" stroke-width="2"/>
+
+    <!-- Counter-rotating amber calibration ring -->
+    <circle cx="0" cy="0" r="35" fill="none" stroke="#F59E0B" stroke-opacity="0.9" stroke-width="2.2" stroke-dasharray="7 5" class="ring-ccw"/>
+
+    <!-- Static precision crosshair & pulsing MCU core -->
+    <line x1="-22" y1="0" x2="22" y2="0" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2"/>
+    <line x1="0" y1="-22" x2="0" y2="22" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2"/>
+    <rect x="-12" y="-12" width="24" height="24" rx="5" fill="#0EA5E9" fill-opacity="0.25" stroke="#38BDF8" stroke-width="1.8"/>
+    <circle cx="0" cy="0" r="4.5" fill="#F59E0B" class="pulse-led"/>
   </g>
 
-  <!-- Top accent bar -->
-  <rect x="64" y="54" width="68" height="4" rx="2" fill="url(#accent)"/>
+  <!-- Live System Status Pill -->
+  <rect x="64" y="38" width="168" height="26" rx="13" fill="#0F2942" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="82" cy="51" r="4" fill="#22C55E" class="pulse-led"/>
+  <text x="95" y="55" fill="#7DD3FC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">
+    SYSTEM ONLINE
+  </text>
 
   <!-- Category Tag -->
-  <text x="146" y="61" fill="#38BDF8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.4">
+  <text x="248" y="55" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2.2">
     MECHATRONICS • ROBOTICS • AUTOMATION
   </text>
 
   <!-- Main Name -->
-  <text x="64" y="138" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-0.5">
+  <text x="64" y="138" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="-0.6">
     Ahmed Shady
   </text>
 
+  <!-- Accent divider -->
+  <rect x="64" y="152" width="120" height="3.5" rx="2" fill="url(#accent)"/>
+
   <!-- Headline -->
-  <text x="64" y="182" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">
+  <text x="64" y="190" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">
     Mechatronics Engineering @ Zagazig University  ·  Vice Managerial Head @ ZUFS Racing Team
   </text>
 
   <!-- Highlight Pill -->
-  <rect x="64" y="210" width="468" height="36" rx="18" fill="#1E293B" fill-opacity="0.85" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.2"/>
-  <circle cx="88" cy="228" r="5" fill="#F59E0B"/>
-  <text x="104" y="233" fill="#FDE68A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">
+  <rect x="64" y="218" width="484" height="38" rx="19" fill="#1E293B" fill-opacity="0.88" stroke="#F59E0B" stroke-opacity="0.6" stroke-width="1.3"/>
+  <circle cx="88" cy="237" r="5" fill="#F59E0B" class="pulse-led"/>
+  <text x="104" y="242" fill="#FDE68A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">
     1st Place — IEEE Zagazig EndGame Sumo Robot Competition
   </text>
 </svg>
