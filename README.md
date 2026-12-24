@@ -54,9 +54,8 @@ Built for **ZUFS Racing Team (Formula Student)** so the team can manage its own 
 | **Robot Name** | `Banana Destroyer 3000` *(3 kg Autonomous Sumo)* |
 | **Team** | Team Banana |
 | **Competition** | **EndGame** Sumo Robot Competition |
-| **Overall Result** | 🥇 **1st Place Overall (557.55 pts)** |
-| **Documentation Award** | 🥈 **2nd Place Technical Report** (among all competing teams) |
-| **My Role** | Team Leader — Electrical wiring & integration, BOM & budget optimization, technical report & QA |
+| **Result** | 🥇 **1st Place** |
+| **My Role** | Team Leader — Electrical wiring & integration, BOM & budget optimization, documentation & QA |
 | **Links** | [GitHub Repository](https://github.com/ENGAhmedShady/Banana-Destroyer-3000) · [Technical Report (Canva)](https://canva.link/z5jjr5mrj1cd1vu) |
 
 </details>
