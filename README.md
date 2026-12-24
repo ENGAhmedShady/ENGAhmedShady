@@ -101,10 +101,6 @@ Built for **ZUFS Racing Team (Formula Student)** so the team can manage its own 
 
 **Engineering & Technical**
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Cloudflare%20Workers-0F172A?style=flat-square&logo=cloudflare&logoColor=F38020" alt="Cloudflare Workers" />
-  <img src="https://img.shields.io/badge/Cloudflare%20D1%20(SQLite)-0F172A?style=flat-square&logo=sqlite&logoColor=38BDF8" alt="Cloudflare D1 SQLite" />
-  <img src="https://img.shields.io/badge/Discord%20Bots-0F172A?style=flat-square&logo=discord&logoColor=5865F2" alt="Discord Bots" />
   <img src="https://img.shields.io/badge/Mechatronics-0F172A?style=flat-square" alt="Mechatronics" />
   <img src="https://img.shields.io/badge/Robotics%20%26%20Automation-0F172A?style=flat-square" alt="Robotics & Automation" />
   <img src="https://img.shields.io/badge/Industrial%20Controllers-0F172A?style=flat-square" alt="Industrial Controllers" />
