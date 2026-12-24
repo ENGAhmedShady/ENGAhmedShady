@@ -19,7 +19,7 @@
 
 ### 👋 About Me
 
-I'm **Ahmed Shady Abd El-Rahman**, a **Mechatronics, Robotics, and Automation Engineering** student at **Zagazig University** (Class of 2028) and **Vice Managerial Head** at **ZUFS Racing Team Official** (Zagazig University Formula Student).
+I'm **Ahmed Shady Abd El-Rahman**, a **Mechatronics, Robotics, and Automation Engineering** student at **Zagazig University** (2025 – Present) and **Vice Managerial Head** at **ZUFS Racing Team Official** (Zagazig University Formula Student).
 
 I bridge **hands-on engineering** (robotics, electrical wiring, industrial controllers, and engineering design) with **technical leadership & operations** (team management, partnerships, data analysis, and large-scale event execution).
 
@@ -73,7 +73,7 @@ I bridge **hands-on engineering** (robotics, electrical wiring, industrial contr
 <summary><b>🎓 [MODULE 03] Education & Click-to-Verify Certifications</b></summary>
 <br />
 
-- **Zagazig University** — Engineer's Degree in *Mechatronics, Robotics, and Automation Engineering* (`Sep 2025 – Oct 2028`)
+- **Zagazig University** — Engineer's Degree in *Mechatronics, Robotics, and Automation Engineering* (`2025 – Present`)
 - **Hands-on Industrial Controllers** — *Egyptian Chinese University*
 - **Persuasion and Influencing Skills** — *almentor* (`Nov 2025`) — [Verify Credential](https://www.almentor.net/certificate/k1xnhn5vqx)
 - **Business Etiquette** — *almentor* (`Oct 2025`) — [Verify Credential](https://www.almentor.net/certificate/n3vtq3mry)
