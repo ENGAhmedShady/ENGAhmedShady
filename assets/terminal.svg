@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 74" width="1200" height="74" role="img" aria-label="Animated engineering status console">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <style>
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+        font-size: 14.5px;
+        font-weight: 600;
+      }
+      .cursor {
+        animation: blink 1s steps(1, end) infinite;
+      }
+      .line1 { animation: cycle1 16s ease-in-out infinite; opacity: 0; }
+      .line2 { animation: cycle2 16s ease-in-out infinite; opacity: 0; }
+      .line3 { animation: cycle3 16s ease-in-out infinite; opacity: 0; }
+      .line4 { animation: cycle4 16s ease-in-out infinite; opacity: 0; }
+
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes cycle1 {
+        0%, 3% { opacity: 0; transform: translateY(6px); }
+        6%, 22% { opacity: 1; transform: translateY(0px); }
+        25%, 100% { opacity: 0; transform: translateY(-6px); }
+      }
+      @keyframes cycle2 {
+        0%, 25% { opacity: 0; transform: translateY(6px); }
+        29%, 47% { opacity: 1; transform: translateY(0px); }
+        50%, 100% { opacity: 0; transform: translateY(-6px); }
+      }
+      @keyframes cycle3 {
+        0%, 50% { opacity: 0; transform: translateY(6px); }
+        54%, 72% { opacity: 1; transform: translateY(0px); }
+        75%, 100% { opacity: 0; transform: translateY(-6px); }
+      }
+      @keyframes cycle4 {
+        0%, 75% { opacity: 0; transform: translateY(6px); }
+        79%, 96% { opacity: 1; transform: translateY(0px); }
+        100% { opacity: 0; transform: translateY(-6px); }
+      }
+    </style>
+  </defs>
+
+  <!-- Console bar -->
+  <rect x="1" y="1" width="1198" height="72" rx="12" fill="url(#termBg)" stroke="#1E293B" stroke-width="1.8"/>
+
+  <!-- Window dots -->
+  <circle cx="28" cy="37" r="5.5" fill="#EF4444"/>
+  <circle cx="48" cy="37" r="5.5" fill="#F59E0B"/>
+  <circle cx="68" cy="37" r="5.5" fill="#22C55E"/>
+
+  <!-- Divider -->
+  <line x1="92" y1="18" x2="92" y2="56" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Static prompt -->
+  <text x="114" y="42" fill="#38BDF8" class="mono">ahmed@mechatronics:~$</text>
+
+  <!-- Cycling status lines -->
+  <text x="342" y="42" fill="#E2E8F0" class="mono line1">
+    robotics --award "1st Place IEEE Zagazig EndGame Sumo Robot (Banana Destroyer 3000)"
+  </text>
+  <text x="342" y="42" fill="#FDE68A" class="mono line2">
+    leadership --org "ZUFS Racing Team Official" --role "Vice Managerial Head"
+  </text>
+  <text x="342" y="42" fill="#7DD3FC" class="mono line3">
+    education --uni "Zagazig University" --major "Mechatronics, Robotics &amp; Automation"
+  </text>
+  <text x="342" y="42" fill="#86EFAC" class="mono line4">
+    connect --languages "Arabic (Native), English (Very Good)" --status "Open to Collaborate"
+  </text>
+
+  <!-- Blinking terminal cursor -->
+  <rect x="1164" y="25" width="10" height="22" rx="2" fill="#38BDF8" class="cursor"/>
+</svg>
