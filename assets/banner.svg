@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Ahmed Shady — Mechatronics, Robotics, and Automation Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0F1E"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#13203A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.06"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <!-- Main container -->
+  <rect x="1" y="1" width="1198" height="298" rx="18" fill="url(#bg)" stroke="#1E293B" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="298" rx="18" fill="url(#grid)"/>
+
+  <!-- Soft ambient glow on right -->
+  <circle cx="995" cy="150" r="175" fill="url(#glow)"/>
+
+  <!-- Circuit trace accents -->
+  <g stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.5" fill="none">
+    <path d="M 0 58 H 90 L 118 86 H 210"/>
+    <circle cx="214" cy="86" r="3.5" fill="#38BDF8" fill-opacity="0.6"/>
+    <path d="M 800 42 H 920 L 950 72 H 1200"/>
+    <circle cx="796" cy="42" r="3.5" fill="#38BDF8" fill-opacity="0.6"/>
+    <path d="M 840 258 H 965 L 995 228 H 1200"/>
+    <circle cx="836" cy="258" r="3.5" fill="#F59E0B" fill-opacity="0.7" stroke="#F59E0B"/>
+  </g>
+
+  <!-- Stylized Mechatronics Gear & Robotics Emblem (Right Side) -->
+  <g transform="translate(1000, 150)">
+    <!-- Outer dashed technical ring -->
+    <circle cx="0" cy="0" r="96" fill="none" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="8 6"/>
+    <circle cx="0" cy="0" r="74" fill="none" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="2"/>
+    <!-- Gear teeth (8 teeth) -->
+    <g fill="#0EA5E9" fill-opacity="0.22" stroke="#38BDF8" stroke-width="1.8">
+      <rect x="-10" y="-88" width="20" height="16" rx="3"/>
+      <rect x="-10" y="72" width="20" height="16" rx="3"/>
+      <rect x="-88" y="-10" width="16" height="20" rx="3"/>
+      <rect x="72" y="-10" width="16" height="20" rx="3"/>
+      <rect x="-10" y="-88" width="20" height="16" rx="3" transform="rotate(45)"/>
+      <rect x="-10" y="72" width="20" height="16" rx="3" transform="rotate(45)"/>
+      <rect x="-88" y="-10" width="16" height="20" rx="3" transform="rotate(45)"/>
+      <rect x="72" y="-10" width="16" height="20" rx="3" transform="rotate(45)"/>
+    </g>
+    <!-- Inner core -->
+    <circle cx="0" cy="0" r="52" fill="#0B1224" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="0" cy="0" r="32" fill="none" stroke="#F59E0B" stroke-opacity="0.85" stroke-width="2" stroke-dasharray="4 4"/>
+    <!-- Crosshair & microchip node -->
+    <line x1="-22" y1="0" x2="22" y2="0" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.2"/>
+    <line x1="0" y1="-22" x2="0" y2="22" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.2"/>
+    <rect x="-11" y="-11" width="22" height="22" rx="4" fill="#0EA5E9" fill-opacity="0.25" stroke="#38BDF8" stroke-width="1.8"/>
+    <circle cx="0" cy="0" r="4" fill="#F59E0B"/>
+  </g>
+
+  <!-- Top accent bar -->
+  <rect x="64" y="54" width="68" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Category Tag -->
+  <text x="146" y="61" fill="#38BDF8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.4">
+    MECHATRONICS • ROBOTICS • AUTOMATION
+  </text>
+
+  <!-- Main Name -->
+  <text x="64" y="138" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-0.5">
+    Ahmed Shady
+  </text>
+
+  <!-- Headline -->
+  <text x="64" y="182" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">
+    Mechatronics Engineering @ Zagazig University  ·  Vice Managerial Head @ ZUFS Racing Team
+  </text>
+
+  <!-- Highlight Pill -->
+  <rect x="64" y="210" width="468" height="36" rx="18" fill="#1E293B" fill-opacity="0.85" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.2"/>
+  <circle cx="88" cy="228" r="5" fill="#F59E0B"/>
+  <text x="104" y="233" fill="#FDE68A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">
+    1st Place — IEEE Zagazig EndGame Sumo Robot Competition
+  </text>
+</svg>
