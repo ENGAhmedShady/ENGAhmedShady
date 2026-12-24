@@ -34,7 +34,19 @@ I bridge **hands-on engineering** (robotics, electrical wiring, industrial contr
 > *Click any module below to expand live details, timelines, and verified credentials.*
 
 <details open>
-<summary><b>🤖 [MODULE 01] Sumo Robot Mission Report — Banana Destroyer 3000 (1st Place 🏆)</b></summary>
+<summary><b>♔ [MODULE 01] ZUFS-Task-Bot — Serverless Discord Task &amp; Database Bot (v0.8 Live)</b></summary>
+<br />
+
+Built for **ZUFS Racing Team (Formula Student)** so the team can manage its own subteam databases and keep track of time, deadlines, and tasks directly in Discord—without scattered spreadsheets.
+
+- **Architecture:** 24/7 serverless **Cloudflare Workers (JavaScript)**, isolated **Cloudflare D1 (SQLite)** database per subteam, **Durable Objects** presence, and 1-minute **Cron Triggers**.
+- **Core Impact:** Automated 24h/2h deadline reminders, late-submission policy, private DM Board grading, and a Chess-rank XP engine (**Pawn → Grandmaster**).
+- **Repository:** [ENGAhmedShady/ZUFS-Task-Bot](https://github.com/ENGAhmedShady/ZUFS-Task-Bot)
+
+</details>
+
+<details>
+<summary><b>🤖 [MODULE 02] Sumo Robot Mission Report — Banana Destroyer 3000 (1st Place 🏆)</b></summary>
 <br />
 
 | Field | Telemetry |
@@ -49,7 +61,7 @@ I bridge **hands-on engineering** (robotics, electrical wiring, industrial contr
 </details>
 
 <details>
-<summary><b>🏎️ [MODULE 02] ZUFS Racing Team Progression & Leadership Log</b></summary>
+<summary><b>🏎️ [MODULE 03] ZUFS Racing Team Progression & Leadership Log</b></summary>
 <br />
 
 ```text
@@ -70,7 +82,7 @@ I bridge **hands-on engineering** (robotics, electrical wiring, industrial contr
 </details>
 
 <details>
-<summary><b>🎓 [MODULE 03] Education & Click-to-Verify Certifications</b></summary>
+<summary><b>🎓 [MODULE 04] Education & Click-to-Verify Certifications</b></summary>
 <br />
 
 - **Zagazig University** — Engineer's Degree in *Mechatronics, Robotics, and Automation Engineering* (`2025 – Present`)
@@ -89,6 +101,10 @@ I bridge **hands-on engineering** (robotics, electrical wiring, industrial contr
 
 **Engineering & Technical**
 <p>
+  <img src="https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Cloudflare%20Workers-0F172A?style=flat-square&logo=cloudflare&logoColor=F38020" alt="Cloudflare Workers" />
+  <img src="https://img.shields.io/badge/Cloudflare%20D1%20(SQLite)-0F172A?style=flat-square&logo=sqlite&logoColor=38BDF8" alt="Cloudflare D1 SQLite" />
+  <img src="https://img.shields.io/badge/Discord%20Bots-0F172A?style=flat-square&logo=discord&logoColor=5865F2" alt="Discord Bots" />
   <img src="https://img.shields.io/badge/Mechatronics-0F172A?style=flat-square" alt="Mechatronics" />
   <img src="https://img.shields.io/badge/Robotics%20%26%20Automation-0F172A?style=flat-square" alt="Robotics & Automation" />
   <img src="https://img.shields.io/badge/Industrial%20Controllers-0F172A?style=flat-square" alt="Industrial Controllers" />
