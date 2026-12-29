@@ -15,6 +15,21 @@
   <img src="https://komarev.com/ghpvc/?username=ENGAhmedShady&label=PROFILE%20VIEWS&color=0EA5E9&style=for-the-badge" alt="Profile Views" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/ENGAhmedShady?tab=followers">
+    <img src="https://img.shields.io/github/followers/ENGAhmedShady?label=Followers&style=flat-square&color=0EA5E9&labelColor=0F172A&logo=github" alt="GitHub Followers" />
+  </a>
+  <a href="https://github.com/ENGAhmedShady?tab=repositories">
+    <img src="https://img.shields.io/badge/Featured%20Projects-2%20Live-22C55E?style=flat-square&labelColor=0F172A" alt="Featured Projects" />
+  </a>
+  <a href="https://github.com/ENGAhmedShady/ZUFS-Task-Bot">
+    <img src="https://img.shields.io/badge/ZUFS--Task--Bot-v0.8%20Live-5865F2?style=flat-square&labelColor=0F172A&logo=discord&logoColor=white" alt="ZUFS-Task-Bot" />
+  </a>
+  <a href="https://github.com/ENGAhmedShady/Banana-Destroyer-3000">
+    <img src="https://img.shields.io/badge/Banana%20Destroyer%203000-1st%20Place-F59E0B?style=flat-square&labelColor=0F172A" alt="Banana Destroyer 3000" />
+  </a>
+</p>
+
 ---
 
 ### 👋 About Me
@@ -117,6 +132,16 @@ Built for **ZUFS Racing Team (Formula Student)** so the team can manage its own 
   <img src="https://img.shields.io/badge/Partnerships%20%26%20PR-1E293B?style=flat-square" alt="Partnerships & PR" />
   <img src="https://img.shields.io/badge/Event%20Organization-1E293B?style=flat-square" alt="Event Organization" />
   <img src="https://img.shields.io/badge/Technical%20Documentation-1E293B?style=flat-square" alt="Technical Documentation" />
+</p>
+
+---
+
+### 📊 GitHub Streak & Activity
+
+<p align="center">
+  <a href="https://github.com/ENGAhmedShady">
+    <img src="https://streak-stats.demolab.com?user=ENGAhmedShady&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8&stroke=1E293B" alt="GitHub Streak Stats" />
+  </a>
 </p>
 
 ---
